@@ -1,0 +1,18 @@
+name: integrity_ops_coder
+agent_class: LlmAgent
+model: gemma-4-31b-it-qat-w4a16-ct
+description: Integrity Ops 5.5 Coding Agent 2 - minimal-diff bug fixer for SWE-style tasks.
+instruction: !include prompts/system.md
+generate_content_config: !include configs/sampling.yaml
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - search_similar_code
+  - get_code_neighbors
+  - get_status
+  - submit_patch
+  - agent_tool:
+      config_path: sub_agents/code_analyzer.yaml
+      skip_summarization: true

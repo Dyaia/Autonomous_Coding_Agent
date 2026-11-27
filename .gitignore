@@ -1,0 +1,15 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large archives, model weights, and Windows shortcuts
+*.zip
+*.safetensors
+*.bin
+*.pth
+*.pt
+*.gguf
+*.lnk
