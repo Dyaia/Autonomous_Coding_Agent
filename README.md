@@ -1,3 +1,5 @@
+![Autonomous Coding Agent Banner](assets/banner.jpg)
+
 # Autonomous Coding Agent (`swe_agent`)
 
 Agent configuration, system prompts, QLoRA fine-tuning notebooks, and local/TPU evaluation harness for an autonomous software engineering agent powered by `gemma-4-31b-it-qat-w4a16-ct`.
